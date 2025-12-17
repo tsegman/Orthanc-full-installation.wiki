@@ -64,19 +64,11 @@ Orthanc Ubuntu server with Plugins install
 
 # Σβήνεις τα πάντα και paste
 
-{
-  /**
-   * Sensitive configuration options. This file must *not* be
-   * publicly-readable. It must only be readable by the users that run
-   * the "orthanc" service.
-   **/
-
-  // The list of the registered users. Because Orthanc uses HTTP
-  // Basic Authentication, the passwords are stored as plain text.
-  "RegisteredUsers" : {
-     "tsegman" : "280783"
-  }
-}
+   {
+     "RegisteredUsers" : {
+        "tsegman" : "280783"
+     }
+   }
 
 
 #
@@ -84,10 +76,10 @@ Orthanc Ubuntu server with Plugins install
 
 # Στο τέλος paste:
 
-"OrthancExplorer2" : {
-  "Enable": true,
-  "IsDefaultOrthancUI": true  // Set to true to replace the old UI at the main URL (e.g., http://your-ip:8042/)
-},
+   "OrthancExplorer2" : {
+     "Enable": true,
+     "IsDefaultOrthancUI": true 
+   },
 #
     sudo systemctl restart orthanc
 # install OHIF Viewer
