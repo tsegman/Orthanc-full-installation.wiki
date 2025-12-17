@@ -16,21 +16,21 @@ Orthanc Ubuntu server with Plugins install
      sudo reboot
 # install Orthanc and dependencies 
      sudo apt install orthanc
-
+#
      sudo apt install orthanc-dicomweb
-
+#
      sudo apt install orthanc-gdcm
-
+#
      sudo apt install orthanc-imagej
-
+#
      sudo apt install orthanc-mysql
-
+#
      sudo apt install orthanc-postgresql
-
+#
      sudo apt install orthanc-python
-
+#
      sudo apt install orthanc-webviewer
-
+#
      sudo apt install orthanc-wsi
 # Commands to start,stop and restart 
 
